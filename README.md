@@ -247,7 +247,7 @@ Never. It does not rewrite text, add schema, or touch meta tags or canonical URL
 Yes, through the OpenAI-compatible endpoint option. Local addresses must be allow-listed explicitly under Advanced settings.
 
 **Does it work with the classic editor?**
-Yes. The same checks and audits appear in a meta box under the editor.
+Yes. The same checks and audits appear in the GEO Inspector box in the right-hand column of the classic editor. If it is hidden, turn it on under Screen Options.
 
 **Where are my API keys stored?**
 In `wp-config.php` constants or environment variables if you define them; otherwise encrypted in the database. Keys are never sent to the browser.
