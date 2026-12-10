@@ -1,0 +1,18 @@
+#!/bin/sh
+# Run PHPUnit inside the container against a SEPARATE WordPress install
+# (table prefix wptest_, selected by GEO_INSPECTOR_TESTS=1): tests can never
+# touch the dev site's settings, API keys, posts or audits.
+# Runs as uid 1000 (maps to the host user, so vendor/ stays yours).
+set -e
+C=geoinspector
+ROOT=/var/www/geoinspector
+P=$ROOT/wp-content/plugins/geo-inspector
+WT="incus exec $C --cwd $ROOT --env GEO_INSPECTOR_TESTS=1 -- runuser -u www-data -- wp --url=https://geoinspector.test"
+incus exec $C -- sh -c 'id dev >/dev/null 2>&1 || useradd -u 1000 -m dev'
+if ! $WT core is-installed 2>/dev/null; then
+  $WT core install --url=https://geoinspector.test --title='GEO Inspector TESTS' --admin_user=admin \
+    --admin_password="$(head -c 18 /dev/urandom | base64)" --admin_email=tests@geoinspector.test --skip-email >/dev/null
+fi
+$WT plugin is-active geo-inspector 2>/dev/null || $WT plugin activate geo-inspector >/dev/null
+incus exec $C --cwd $P --user 1000 --env HOME=/home/dev -- sh -c "[ -d vendor/phpunit ] || composer install --no-interaction --quiet"
+incus exec $C --cwd $P --user 1000 --env HOME=/home/dev --env GEO_INSPECTOR_TESTS=1 -- php vendor/bin/phpunit "$@"

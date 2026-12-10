@@ -1,0 +1,3 @@
+#!/bin/sh
+# Run WP-CLI inside the geoinspector container as the web user. Usage: .dev/wp plugin list
+exec incus exec geoinspector --cwd /var/www/geoinspector -- runuser -u www-data -- wp "$@"

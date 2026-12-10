@@ -1,0 +1,21 @@
+/vendor/
+/node_modules/
+/.dev/certs/
+/.dev/.dbpass
+/.dev/credentials.env
+/.dev/provision.log
+/.dev/nginx.conf
+/.phpunit.cache/
+/dist/
+
+# Private notes: business research, correspondence and the website page source
+/docs/AFFILIATE-RESEARCH.md
+/docs/WPORG-REVIEW-EMAIL.md
+/docs/SPEC-REVIEW.md
+/docs/site-page/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

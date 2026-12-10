@@ -1,0 +1,1235 @@
+# Copyright (C) 2026 IvanLabs
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-10T22:24:37+00:00\n"
+"Project-Id-Version: GEO Inspector 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/geo-inspector\n"
+"X-Domain: geo-inspector\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: geo-inspector.php:3
+#: src/Admin/ClassicMetaBox.php:31
+#: src/Admin/SettingsPage.php:34
+#: src/Admin/SettingsPage.php:138
+#: assets/js/editor.js:95
+#: assets/js/editor.js:98
+msgid "GEO Inspector"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: geo-inspector.php:4
+msgid "https://ivanlabs.com/wordpress/geo-inspector/"
+msgstr ""
+
+#. Description of the plugin
+#: geo-inspector.php:5
+msgid "Evidence-based audits of how extractable and citable an article is for AI answer engines. Local structural checks are free; the optional semantic audit uses your own API key. Does not modify content."
+msgstr ""
+
+#. Author of the plugin
+#: geo-inspector.php:9
+msgid "IvanLabs"
+msgstr ""
+
+#. Author URI of the plugin
+#: geo-inspector.php:10
+msgid "https://ivanlabs.com/"
+msgstr ""
+
+#: src/Admin/ClassicMetaBox.php:39
+#: assets/js/editor.js:84
+msgid "Save the post once to enable analysis."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:29
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:48
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:113
+msgid "Key in wp-config.php"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:114
+msgid "Key in environment"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:115
+msgid "Key saved (encrypted)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:116
+msgid "No key yet"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:119
+msgid "Lite"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:120
+msgid "Balanced"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:121
+msgid "Pro"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:125
+#: src/Admin/SettingsPage.php:145
+msgid "Provider"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:126
+#: src/Admin/SettingsPage.php:149
+#: src/Admin/SettingsPage.php:270
+#: src/Admin/SettingsPage.php:295
+msgid "Model"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:127
+#: src/Admin/SettingsPage.php:312
+msgid "Cost controls"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:128
+msgid "Privacy"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:129
+msgid "Advanced"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:130
+#: src/Admin/SettingsPage.php:423
+msgid "Methodology"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:139
+msgid "Audits how easy an article is to extract, attribute and cite for AI answer engines. It does not predict real citations or guarantee visibility, and it never changes your content."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:140
+msgid "How to use GEO Inspector"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:140
+#: src/Admin/SettingsPage.php:449
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:157
+msgid "Not selected"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:162
+#: src/Admin/SettingsPage.php:227
+msgid "API key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:170
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:176
+msgid "Settings sections"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:190
+msgid "AI provider"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:191
+msgid "Bring your own key. AI audits are optional and billed by the provider directly to your account; the free structural checks work without any key."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:207
+msgid "Create an account"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:208
+msgid "Get an API key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:209
+msgid "Provider privacy policy"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:216
+msgid "Base URL (…/v1)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:220
+msgid "Display name"
+msgstr ""
+
+#. translators: 1: masked key, 2: constant name
+#: src/Admin/SettingsPage.php:232
+#, php-format
+msgid "Set in wp-config.php / environment (%1$s) as %2$s. Not editable here."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:238
+msgid "Paste a key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:242
+msgid "The stored key can no longer be decrypted (wp-config secrets changed). Paste it again."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:244
+msgid "Stored encrypted. Leave empty to keep it."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:245
+msgid "Remove stored key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:252
+msgid "Test connection"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:261
+msgid "Keys cannot be stored in the database securely on this site (no unique wp-config secrets). Define GEO_INSPECTOR_<PROVIDER>_KEY in wp-config.php instead."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:263
+msgid "Tip: the safest option is a constant in wp-config.php, e.g. define( 'GEO_INSPECTOR_OPENROUTER_KEY', '…' ); Keys are never sent to the browser."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:271
+msgid "Pick a quality level, or any model from the list. Presets are resolved from the provider's current catalogue when you click them and saved as a fixed model ID: the plugin never switches model on its own."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:275
+msgid "Loading models and prices…"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:279
+msgid "Selected model ID"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:286
+msgid "All models, cheapest first"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:288
+msgid "Filter models"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:289
+msgid "Filter: claude, llama, mistral…"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:290
+msgid "Only suitable models (JSON-schema output, 32k+ context, text)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:291
+msgid "Refresh list"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:296
+msgid "Input $/1M"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:297
+msgid "Output $/1M"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:298
+msgid "≈ per audit"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:299
+msgid "Context"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:300
+msgid "Action"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:313
+msgid "Every AI audit spends money on your API account. These limits keep that predictable."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:318
+msgid "Who can run AI audits"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:323
+msgid "Administrators only"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:324
+msgid "Editors and administrators"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:325
+msgid "Authors and above"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:326
+msgid "Contributors and above"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:333
+msgid "Anyone who can edit a post can still run the free local checks."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:337
+msgid "AI audits per user per 24h"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:338
+msgid "0 = unlimited"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:341
+msgid "Max output tokens"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:345
+msgid "Max article characters"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:347
+msgid "Longer articles are refused with a clear message, never silently truncated."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:350
+msgid "Request timeout (seconds)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:354
+msgid "Price for estimates (USD per 1M tokens)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:357
+msgid "Input"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:358
+msgid "Output"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:360
+msgid "Optional. Used only for the pre-run estimate. If empty, OpenRouter's public list price is used when available; otherwise the estimate is shown as unknown (never as free). Actual cost is shown only when the provider reports it."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:364
+msgid "Repair attempt"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:365
+msgid "If the model returns malformed output, ask it once to correct it."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:366
+msgid "This makes one extra, billed request in that case. Off by default."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:375
+msgid "Data and privacy"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:376
+msgid "What leaves your site, and how long results are kept."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:379
+msgid "Nothing is sent anywhere until an editor clicks “Analyze” and confirms. Then the saved article (title, excerpt, block text, headings, link URLs, post type, language, dates) and the local check results are sent to the selected provider only. No telemetry is sent to IvanLabs. Prompts, article text and keys are never written to logs."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:382
+msgid "Keep audit results for (days)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:386
+msgid "On uninstall"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:387
+msgid "Delete all audits, settings and stored keys when the plugin is deleted."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:396
+msgid "Advanced: local endpoints"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:397
+msgid "Only needed for a model server on your own network, such as a local LLM."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:400
+msgid "Risk: allowing private or loopback addresses lets this site send requests inside your network. Only allowlist hosts you run yourself (e.g. a local LLM server)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:403
+msgid "Allow local endpoints"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:404
+msgid "Enable the allowlist below"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:407
+msgid "Allowlist (host:port per line)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:414
+msgid "Save Changes"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:415
+msgid "Changes apply to new audits. Existing results are kept."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:424
+msgid "The AI model scores each category 0–100 (or “not assessable”) and must cite block IDs and exact excerpts; the plugin checks every excerpt against your text. The overall score is computed by the plugin, not the model, and is hidden when less than the threshold of weighted categories could be assessed."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:428
+msgid "Category"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:428
+msgid "Weight"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:428
+msgid "What is evaluated"
+msgstr ""
+
+#. translators: 1: rubric version, 2: coverage threshold
+#: src/Admin/SettingsPage.php:442
+#, php-format
+msgid "Rubric v%1$s. Coverage threshold: %2$d%%. Weights and threshold are initial hypotheses, not validated ranking factors of any search or answer engine."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:449
+msgid "Read the full documentation"
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:40
+msgid "The body contains an H1. Themes usually render the post title as H1, so this creates two top-level headings."
+msgstr ""
+
+#. translators: 1: previous heading level, 2: this heading level
+#: src/Analysis/LocalAnalyzer.php:46
+#, php-format
+msgid "Heading level jumps from H%1$d to H%2$d. Skipped levels make the outline harder to extract."
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:55
+msgid "Long heading. Short, descriptive headings are easier to use as section labels."
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:64
+msgid "Image without alt text. Its content is invisible to text-based extraction."
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:76
+msgid "Vague link text. Descriptive anchor text tells readers and machines what the source is."
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:82
+msgid "Paragraph over 150 words. Consider splitting so each passage answers one thing."
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:93
+msgid "The opening paragraph is long. A concise lead that states the main point helps answer extraction."
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:97
+msgid "No subheadings in a long article. Sections make individual passages addressable."
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:100
+msgid "No outbound links. If the article makes factual claims, linking primary sources makes attribution visible. (This is an observation, not proof of a problem.)"
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:103
+msgid "No manual excerpt. A one-or-two sentence summary is useful context, but optional."
+msgstr ""
+
+#: src/Analysis/LocalAnalyzer.php:106
+msgid "Very short article: most semantic categories may not be assessable."
+msgstr ""
+
+#. translators: 1: block or shortcode name, 2: reason
+#: src/Analysis/LocalAnalyzer.php:113
+#, php-format
+msgid "%1$s was not analyzed: %2$s."
+msgstr ""
+
+#: src/Jobs/Coordinator.php:72
+msgid "Post title, excerpt and the text of every analyzed block"
+msgstr ""
+
+#: src/Jobs/Coordinator.php:73
+msgid "Headings and the URLs/anchor text of links in the content"
+msgstr ""
+
+#: src/Jobs/Coordinator.php:74
+msgid "Post type, site language, publish and modified dates"
+msgstr ""
+
+#: src/Jobs/Coordinator.php:75
+msgid "Results of the local structural checks"
+msgstr ""
+
+#: src/Jobs/Coordinator.php:78
+msgid "Your API key (it only authenticates the request and is never part of the article data)"
+msgstr ""
+
+#: src/Jobs/Coordinator.php:79
+msgid "No author names, emails, comments, visitor data or site URL"
+msgstr ""
+
+#: src/Jobs/Coordinator.php:80
+msgid "Blocks listed as omitted (embeds, dynamic blocks, shortcodes)"
+msgstr ""
+
+#: src/Jobs/Coordinator.php:148
+msgid "Your role is not allowed to run paid AI audits on this site. Local checks are still available."
+msgstr ""
+
+#: src/Jobs/Coordinator.php:151
+msgid "Confirm that the article may be sent to the AI provider."
+msgstr ""
+
+#: src/Jobs/Coordinator.php:154
+msgid "No AI provider is configured. An administrator can set one up under Settings → GEO Inspector."
+msgstr ""
+
+#: src/Jobs/Coordinator.php:163
+msgid "The saved post has no analyzable text. Save your changes first."
+msgstr ""
+
+#. translators: 1: article characters, 2: limit
+#: src/Jobs/Coordinator.php:170
+#, php-format
+msgid "The article has %1$s characters; the configured limit is %2$s. It is not truncated silently — raise the limit in settings if your model supports it."
+msgstr ""
+
+#: src/Jobs/Coordinator.php:193
+msgid "You reached the daily limit of AI audits set by the administrator."
+msgstr ""
+
+#: src/Jobs/Coordinator.php:219
+msgid "Could not queue the audit."
+msgstr ""
+
+#: src/Jobs/Coordinator.php:244
+msgid "The background worker stopped before finishing. The provider request may have been billed; the audit was not retried automatically."
+msgstr ""
+
+#: src/Jobs/Runner.php:51
+msgid "Stored snapshot is unreadable."
+msgstr ""
+
+#: src/Jobs/Runner.php:58
+msgid "The provider or model changed after this audit was queued. Start a new audit."
+msgstr ""
+
+#: src/Jobs/Runner.php:86
+msgid "The model's answer did not match the required format, so no score is shown."
+msgstr ""
+
+#: src/Jobs/Runner.php:106
+msgid "Unexpected error while running the audit."
+msgstr ""
+
+#: src/Jobs/Runner.php:114
+msgid "Cancelled before the request was sent."
+msgstr ""
+
+#: src/Plugin.php:148
+msgid "When an editor explicitly runs a semantic audit, GEO Inspector sends the saved article text (title, body, excerpt, headings, link URLs and basic metadata such as post type, language and dates) to the AI provider configured by the site administrator. No visitor data is sent. Audit results are stored in this site's database and deleted after the configured retention period."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:50
+msgid "No API key configured for this provider."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:53
+msgid "No model selected. Choose a model in Settings → GEO Inspector."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:96
+msgid "The model hit the output token limit and the response was truncated. Increase “Max output tokens” or use a model with a larger output limit."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:99
+msgid "The model returned no usable content."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:164
+msgid "Could not connect to the provider."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:167
+msgid "The provider did not respond in time. The request may still have been processed and billed."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:169
+msgid "Network error while contacting the provider."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:177
+msgid "The endpoint answered with a redirect, which is not followed for security reasons. Use the final URL."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:197
+msgid "The provider rejected the API key (unauthorized or forbidden)."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:198
+msgid "The provider account has insufficient credits or quota."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:199
+msgid "Rate limited by the provider."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:200
+msgid "The article is too long for this model's context window."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:201
+msgid "The provider rejected the request."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:202
+msgid "The provider is temporarily unavailable."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:203
+msgid "Unexpected response from the provider."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:229
+#: src/Providers/OpenRouter.php:73
+msgid "No API key configured."
+msgstr ""
+
+#: src/Providers/ChatCompletionsProvider.php:235
+#: src/Providers/OpenRouter.php:80
+msgid "Connected. The key was accepted."
+msgstr ""
+
+#: src/Providers/CompatibleProvider.php:26
+#: src/Providers/ProviderRegistry.php:67
+msgid "OpenAI-compatible endpoint"
+msgstr ""
+
+#: src/Providers/CompatibleProvider.php:35
+msgid "No endpoint URL configured."
+msgstr ""
+
+#: src/Providers/CompatibleProvider.php:38
+msgid "Custom endpoints require the PHP cURL extension (needed to pin the validated IP address)."
+msgstr ""
+
+#: src/Rest/AuditController.php:99
+msgid "Invalid post ID."
+msgstr ""
+
+#: src/Rest/AuditController.php:107
+msgid "Audit not found."
+msgstr ""
+
+#: src/Rest/AuditController.php:183
+msgid "This audit has already finished."
+msgstr ""
+
+#: src/Rest/AuditController.php:189
+msgid "Cancellation requested. A request already sent to the provider cannot be recalled and may still be billed."
+msgstr ""
+
+#: src/Rest/AuditController.php:190
+msgid "Cancelled before anything was sent."
+msgstr ""
+
+#: src/Rest/AuditController.php:199
+msgid "Cancel the audit before deleting it."
+msgstr ""
+
+#: src/Rest/SettingsController.php:60
+msgid "The key you entered contains invalid characters."
+msgstr ""
+
+#: src/Security/CredentialStore.php:73
+msgid "Unknown provider."
+msgstr ""
+
+#: src/Security/CredentialStore.php:77
+msgid "The API key format looks invalid."
+msgstr ""
+
+#: src/Security/CredentialStore.php:83
+msgid "Cannot store the key securely: wp-config.php has no unique AUTH_KEY/SECURE_AUTH_KEY and no GEO_INSPECTOR_ENCRYPTION_KEY. Define the key as a constant instead."
+msgstr ""
+
+#: src/Security/CredentialStore.php:114
+msgid "This does not look like an OpenRouter key (they start with \"sk-or-\"). It was saved anyway; use “Test connection” to check."
+msgstr ""
+
+#: src/Security/CredentialStore.php:117
+msgid "This does not look like an OpenAI key (they start with \"sk-\"). It was saved anyway; use “Test connection” to check."
+msgstr ""
+
+#: src/Security/EndpointPolicy.php:37
+msgid "The endpoint URL is not valid."
+msgstr ""
+
+#: src/Security/EndpointPolicy.php:41
+msgid "Only https:// endpoints are supported."
+msgstr ""
+
+#: src/Security/EndpointPolicy.php:44
+msgid "The endpoint URL must not contain credentials, a query string or a fragment."
+msgstr ""
+
+#: src/Security/EndpointPolicy.php:49
+msgid "Invalid port."
+msgstr ""
+
+#: src/Security/EndpointPolicy.php:57
+msgid "The endpoint host could not be resolved."
+msgstr ""
+
+#. translators: %s: host:port
+#: src/Security/EndpointPolicy.php:71
+#, php-format
+msgid "%s resolves to a private, loopback or reserved address. Local endpoints must be explicitly enabled and allowlisted by an administrator."
+msgstr ""
+
+#: src/Security/EndpointPolicy.php:77
+msgid "Remote endpoints must use https://. Plain http is only allowed for allowlisted local endpoints."
+msgstr ""
+
+#: assets/js/panel.js:64
+#: assets/js/settings.js:46
+msgid "Request failed."
+msgstr ""
+
+#: assets/js/panel.js:134
+msgid "Running structural checks…"
+msgstr ""
+
+#: assets/js/panel.js:137
+msgid "Structural checks complete."
+msgstr ""
+
+#: assets/js/panel.js:156
+msgid "Queuing AI audit…"
+msgstr ""
+
+#: assets/js/panel.js:169
+msgid "This exact content was already audited with the same model. Showing that result (no new charge)."
+msgstr ""
+
+#: assets/js/panel.js:170
+msgid "AI audit queued."
+msgstr ""
+
+#: assets/js/panel.js:193
+msgid "Delete this stored audit? This cannot be undone."
+msgstr ""
+
+#: assets/js/panel.js:201
+msgid "Audit deleted."
+msgstr ""
+
+#: assets/js/panel.js:215
+msgid "AI audit complete."
+msgstr ""
+
+#. translators: %s: audit state, e.g. queued or running
+#: assets/js/panel.js:215
+#, js-format
+msgid "AI audit %s."
+msgstr ""
+
+#: assets/js/panel.js:242
+msgid "Content changed since these checks ran."
+msgstr ""
+
+#: assets/js/panel.js:248
+msgid "Words"
+msgstr ""
+
+#: assets/js/panel.js:249
+msgid "Headings"
+msgstr ""
+
+#. translators: %1$d: number of headings, %2$d: how many of them are phrased as questions
+#: assets/js/panel.js:249
+#, js-format
+msgid "%1$d (%2$d as questions)"
+msgstr ""
+
+#: assets/js/panel.js:250
+msgid "Lists / tables"
+msgstr ""
+
+#: assets/js/panel.js:251
+msgid "Links int / ext"
+msgstr ""
+
+#: assets/js/panel.js:252
+msgid "Omitted blocks"
+msgstr ""
+
+#: assets/js/panel.js:257
+msgid "No structural issues found."
+msgstr ""
+
+#: assets/js/panel.js:281
+msgid "Structural checks"
+msgstr ""
+
+#: assets/js/panel.js:282
+msgid "Free. Runs on your server; nothing is sent anywhere."
+msgstr ""
+
+#: assets/js/panel.js:283
+msgid "Run structural checks"
+msgstr ""
+
+#: assets/js/panel.js:312
+msgid "Select this block in the editor"
+msgstr ""
+
+#: assets/js/panel.js:312
+msgid "Content changed; block positions may no longer match"
+msgstr ""
+
+#. translators: %s: block reference in the audit, e.g. b0003
+#: assets/js/panel.js:317
+#, js-format
+msgid "Show %s"
+msgstr ""
+
+#: assets/js/panel.js:323
+msgid "AI audit"
+msgstr ""
+
+#: assets/js/panel.js:325
+msgid "Loading…"
+msgstr ""
+
+#: assets/js/panel.js:329
+msgid "No AI provider configured. Structural checks still work."
+msgstr ""
+
+#: assets/js/panel.js:331
+msgid "Configure a provider"
+msgstr ""
+
+#. translators: %1$s: provider name, %2$s: model ID
+#: assets/js/panel.js:335
+#, js-format
+msgid "%1$s · %2$s"
+msgstr ""
+
+#: assets/js/panel.js:337
+msgid "Your role cannot run paid AI audits on this site."
+msgstr ""
+
+#. translators: %1$d: article length in characters, %2$d: configured limit
+#: assets/js/panel.js:341
+#, js-format
+msgid "Article too long (%1$d characters, limit %2$d). It will not be truncated silently."
+msgstr ""
+
+#: assets/js/panel.js:356
+msgid "Analyze saved content…"
+msgstr ""
+
+#. translators: %d: number of AI audits the user can still run
+#: assets/js/panel.js:359
+#, js-format
+msgid "%d AI audits left (24-hour limit)."
+msgstr ""
+
+#: assets/js/panel.js:366
+msgid "prices set by your admin"
+msgstr ""
+
+#: assets/js/panel.js:367
+msgid "OpenRouter list price"
+msgstr ""
+
+#: assets/js/panel.js:368
+msgid "OpenRouter reference price"
+msgstr ""
+
+#. translators: %1$s: typical cost in USD, %2$s: maximum cost in USD, %3$s: where the prices come from
+#: assets/js/panel.js:372
+#, js-format
+msgid "usually ~$%1$s, at most ~$%2$s (%3$s)"
+msgstr ""
+
+#. translators: %1$s: maximum cost in USD, %2$s: where the prices come from
+#: assets/js/panel.js:373
+#, js-format
+msgid "up to about $%1$s (%2$s)"
+msgstr ""
+
+#: assets/js/panel.js:374
+msgid "unknown — this provider/model has no price configured"
+msgstr ""
+
+#: assets/js/panel.js:379
+msgid "Confirm data transfer"
+msgstr ""
+
+#: assets/js/panel.js:380
+msgid "You have unsaved changes. Only the last SAVED version will be analyzed."
+msgstr ""
+
+#. translators: %s: post status, e.g. draft or private
+#: assets/js/panel.js:381
+#, js-format
+msgid "This post is not public (status: %s). Its content will leave this site."
+msgstr ""
+
+#: assets/js/panel.js:382
+msgid "Sent to: "
+msgstr ""
+
+#: assets/js/panel.js:386
+msgid "Not sent: "
+msgstr ""
+
+#. translators: %1$d: estimated input tokens, %2$d: output token limit, %3$s: cost estimate text
+#: assets/js/panel.js:390
+#, js-format
+msgid "Size: ~%1$d input tokens, max %2$d output tokens. Estimated cost: %3$s. Billed by the provider to your account."
+msgstr ""
+
+#: assets/js/panel.js:391
+msgid "If the output is malformed, one extra (billed) repair request may be made."
+msgstr ""
+
+#: assets/js/panel.js:404
+msgid "I understand and want to send this article to the provider."
+msgstr ""
+
+#: assets/js/panel.js:419
+msgid "Re-run even though this content was already audited (new charge)"
+msgstr ""
+
+#: assets/js/panel.js:422
+msgid "Send and analyze"
+msgstr ""
+
+#: assets/js/panel.js:430
+msgid "Cancel"
+msgstr ""
+
+#. translators: %d: audit ID
+#: assets/js/panel.js:453
+#, js-format
+msgid "Audit #%d"
+msgstr ""
+
+#: assets/js/panel.js:464
+msgid "Queued — waiting for a background worker…"
+msgstr ""
+
+#: assets/js/panel.js:464
+msgid "Running — waiting for the model…"
+msgstr ""
+
+#: assets/js/panel.js:467
+msgid "Cancel audit"
+msgstr ""
+
+#: assets/js/panel.js:468
+msgid "A request already sent cannot be recalled and may still be billed."
+msgstr ""
+
+#: assets/js/panel.js:474
+msgid "Failed: "
+msgstr ""
+
+#: assets/js/panel.js:474
+msgid "Cancelled: "
+msgstr ""
+
+#: assets/js/panel.js:483
+msgid "Outdated: the saved content changed after this audit. Scores below describe the earlier version."
+msgstr ""
+
+#: assets/js/panel.js:490
+msgid "Estimated citation readiness"
+msgstr ""
+
+#: assets/js/panel.js:495
+msgid "Insufficient evidence for an overall score"
+msgstr ""
+
+#. translators: %1$d: weighted coverage percent, %2$d: minimum coverage percent, %3$s: rubric version
+#: assets/js/panel.js:497
+#, js-format
+msgid "Coverage %1$d%% (threshold %2$d%%) · rubric v%3$s · computed by the plugin, not the model"
+msgstr ""
+
+#: assets/js/panel.js:500
+msgid "Categories"
+msgstr ""
+
+#: assets/js/panel.js:508
+msgid "n/a"
+msgstr ""
+
+#. translators: %d: category weight
+#: assets/js/panel.js:512
+#, js-format
+msgid "Weight %d"
+msgstr ""
+
+#. translators: %d: number of findings
+#: assets/js/panel.js:522
+#, js-format
+msgid "Findings (%d)"
+msgstr ""
+
+#: assets/js/panel.js:534
+msgid "Suggestion: "
+msgstr ""
+
+#: assets/js/panel.js:541
+msgid "Questions readers may ask that the article does not answer"
+msgstr ""
+
+#: assets/js/panel.js:546
+msgid "Limitations"
+msgstr ""
+
+#: assets/js/panel.js:551
+msgid "This is an estimate of extractability and attribution signals, not a prediction of real AI citations. Source credibility and originality cannot be verified from the text alone."
+msgstr ""
+
+#. translators: %d: number of removed block references
+#: assets/js/panel.js:554
+#, js-format
+msgid "%d block reference(s) from the model did not exist and were removed."
+msgstr ""
+
+#: assets/js/panel.js:562
+msgid "Excerpt found verbatim in the article."
+msgstr ""
+
+#: assets/js/panel.js:563
+msgid "Excerpt NOT found in the article text — the model may have paraphrased or invented it. Treat with caution."
+msgstr ""
+
+#: assets/js/panel.js:564
+msgid "The model cited a block that does not exist."
+msgstr ""
+
+#. translators: %1$s: input tokens, %2$s: output tokens
+#: assets/js/panel.js:573
+#, js-format
+msgid "Tokens: %1$s in / %2$s out"
+msgstr ""
+
+#. translators: %s: cost with currency
+#: assets/js/panel.js:575
+#, js-format
+msgid "Cost %s (reported by provider)"
+msgstr ""
+
+#: assets/js/panel.js:575
+msgid "Cost not reported by provider"
+msgstr ""
+
+#. translators: %d: number of provider requests
+#: assets/js/panel.js:576
+#, js-format
+msgid "%d requests"
+msgstr ""
+
+#. translators: %s: provider request ID
+#: assets/js/panel.js:578
+#, js-format
+msgid "Request ID: %s"
+msgstr ""
+
+#: assets/js/panel.js:590
+msgid "History"
+msgstr ""
+
+#: assets/js/panel.js:599
+msgid "outdated"
+msgstr ""
+
+#. translators: %d: audit ID
+#: assets/js/panel.js:602
+#, js-format
+msgid "Delete audit %d"
+msgstr ""
+
+#: assets/js/panel.js:637
+msgid "Unsaved changes are not analyzed. Save first to audit the current text."
+msgstr ""
+
+#: assets/js/settings.js:25
+msgid "Testing…"
+msgstr ""
+
+#. translators: %s: masked API key, e.g. sk-or-…1234
+#: assets/js/settings.js:30
+#, js-format
+msgid "Tested the key you entered (%s)."
+msgstr ""
+
+#. translators: %s: masked API key, e.g. sk-or-…1234
+#: assets/js/settings.js:31
+#, js-format
+msgid "Tested the saved key (%s)."
+msgstr ""
+
+#: assets/js/settings.js:34
+msgid "Not saved yet — click “Save Changes” to keep it."
+msgstr ""
+
+#. translators: %s: remaining credit in USD
+#: assets/js/settings.js:38
+#, js-format
+msgid "Credit limit remaining: $%s."
+msgstr ""
+
+#. translators: %s: amount spent in USD
+#: assets/js/settings.js:40
+#, js-format
+msgid "Usage so far: $%s."
+msgstr ""
+
+#: assets/js/settings.js:58
+msgid "Not saved yet — “Test connection” will test this key; click “Save Changes” to keep it."
+msgstr ""
+
+#: assets/js/settings.js:105
+msgid "unknown"
+msgstr ""
+
+#: assets/js/settings.js:149
+msgid "No model selected yet."
+msgstr ""
+
+#: assets/js/settings.js:153
+msgid "Not in the provider's current list — check the ID."
+msgstr ""
+
+#. translators: %1$s: cost per audit, %2$s: cost per 100 audits
+#: assets/js/settings.js:158
+#, js-format
+msgid "≈ %1$s per audit, ≈ %2$s per 100"
+msgstr ""
+
+#: assets/js/settings.js:160
+#: assets/js/settings.js:202
+msgid "price unknown"
+msgstr ""
+
+#: assets/js/settings.js:163
+msgid "no JSON-schema support: more failed audits likely"
+msgstr ""
+
+#: assets/js/settings.js:166
+msgid "reasoning model (run at low effort)"
+msgstr ""
+
+#: assets/js/settings.js:178
+msgid "Presets are not available for custom endpoints; enter the model ID below."
+msgstr ""
+
+#. translators: %s: cost per audit
+#: assets/js/settings.js:202
+#, js-format
+msgid "≈ %s / audit"
+msgstr ""
+
+#. translators: %s: cost per 100 audits
+#: assets/js/settings.js:204
+#, js-format
+msgid "≈ %s per 100 audits"
+msgstr ""
+
+#: assets/js/settings.js:205
+msgid "No suitable model in this provider's list"
+msgstr ""
+
+#. translators: %1$s: input price, %2$s: output price
+#: assets/js/settings.js:207
+#, js-format
+msgid "%1$s in / %2$s out per 1M tokens"
+msgstr ""
+
+#: assets/js/settings.js:236
+msgid "open"
+msgstr ""
+
+#: assets/js/settings.js:237
+msgid "reasoning"
+msgstr ""
+
+#: assets/js/settings.js:238
+msgid "no JSON schema"
+msgstr ""
+
+#: assets/js/settings.js:252
+msgid "Selected"
+msgstr ""
+
+#: assets/js/settings.js:252
+msgid "Use"
+msgstr ""
+
+#. translators: %1$d: number of models shown, %2$d: total number of models
+#: assets/js/settings.js:256
+#, js-format
+msgid "%1$d shown of %2$d"
+msgstr ""
+
+#: assets/js/settings.js:263
+msgid "Loading models…"
+msgstr ""
+
+#: assets/js/settings.js:280
+msgid "Prices are OpenRouter's public list prices for the same OpenAI models, shown as a reference; OpenAI bills you directly."
+msgstr ""
+
+#: assets/js/settings.js:281
+msgid "Prices are OpenRouter's public list prices."
+msgstr ""
+
+#. translators: %1$s: input tokens, %2$s: output tokens
+#: assets/js/settings.js:283
+#, js-format
+msgid "“Per audit” is a rough estimate for a ~1,500-word article: %1$s input + %2$s output tokens (plus ~1,500 for reasoning models). The editor shows an estimate for the actual article before you send, and the real cost afterwards when the provider reports it."
+msgstr ""
+
+#: assets/js/settings.js:284
+msgid "No models listed. Save a valid API key (and endpoint URL) first, then reload."
+msgstr ""
+
+#: assets/js/settings.js:291
+msgid "Could not load models."
+msgstr ""

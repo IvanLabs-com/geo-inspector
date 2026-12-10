@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["categories", "findings", "missing_questions", "limitations"],
+  "properties": {
+    "categories": {
+      "type": "object", "additionalProperties": false,
+      "required": ["answerability", "source_credibility", "information_density", "content_structure", "entity_clarity", "topical_completeness", "original_contribution"],
+      "properties": {
+        "answerability": {"$ref": "#/$defs/category"},
+        "source_credibility": {"$ref": "#/$defs/category"},
+        "information_density": {"$ref": "#/$defs/category"},
+        "content_structure": {"$ref": "#/$defs/category"},
+        "entity_clarity": {"$ref": "#/$defs/category"},
+        "topical_completeness": {"$ref": "#/$defs/category"},
+        "original_contribution": {"$ref": "#/$defs/category"}
+      }
+    },
+    "findings": {"type": "array", "maxItems": 30, "items": {"$ref": "#/$defs/finding"}},
+    "missing_questions": {"type": "array", "maxItems": 10, "items": {"type": "string", "maxLength": 500}},
+    "limitations": {"type": "array", "maxItems": 10, "items": {"type": "string", "maxLength": 500}}
+  },
+  "$defs": {
+    "category": {
+      "type": "object", "additionalProperties": false,
+      "required": ["score", "rationale", "block_ids"],
+      "properties": {
+        "score": {"type": ["integer", "null"], "minimum": 0, "maximum": 100},
+        "rationale": {"type": "string", "maxLength": 1000},
+        "block_ids": {"type": "array", "maxItems": 20, "items": {"type": "string", "maxLength": 16}}
+      }
+    },
+    "finding": {
+      "type": "object", "additionalProperties": false,
+      "required": ["category", "severity", "block_id", "evidence", "problem", "recommendation"],
+      "properties": {
+        "category": {"type": "string", "enum": ["answerability", "source_credibility", "information_density", "content_structure", "entity_clarity", "topical_completeness", "original_contribution"]},
+        "severity": {"type": "string", "enum": ["high", "medium", "low"]},
+        "block_id": {"type": ["string", "null"], "maxLength": 16},
+        "evidence": {"type": "string", "maxLength": 500},
+        "problem": {"type": "string", "maxLength": 1000},
+        "recommendation": {"type": "string", "maxLength": 1500}
+      }
+    }
+  }
+}

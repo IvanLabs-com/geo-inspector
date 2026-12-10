@@ -1,0 +1,21 @@
+{
+  "version": "1",
+  "coverage_threshold": 70,
+  "note": "Weights and threshold are initial engineering hypotheses, not validated ranking factors of any search or answer engine.",
+  "anchors": {
+    "0": "absent or fundamentally deficient",
+    "25": "weak",
+    "50": "partial",
+    "75": "strong with gaps",
+    "100": "excellent within supplied scope"
+  },
+  "categories": [
+    {"key": "answerability", "label": "Answerability", "weight": 20, "focus": "Direct, self-contained answers appropriate to the article's intent."},
+    {"key": "source_credibility", "label": "Source credibility signals", "weight": 20, "focus": "Attribution, references, and a visible distinction between claims and opinions. Observed signals only; credibility itself is not verified."},
+    {"key": "information_density", "label": "Information density", "weight": 15, "focus": "Specific, useful information with minimal redundancy or filler."},
+    {"key": "content_structure", "label": "Content structure", "weight": 15, "focus": "Logical organization and extractable, well-labelled sections."},
+    {"key": "entity_clarity", "label": "Entity clarity", "weight": 10, "focus": "Explicit names, definitions and unambiguous references."},
+    {"key": "topical_completeness", "label": "Topical completeness", "weight": 10, "focus": "Coverage of the relevant questions within the article's declared scope."},
+    {"key": "original_contribution", "label": "Original contribution signals", "weight": 10, "focus": "Explicit original examples, data, experience or methodology. Observed signals only; novelty is not verified."}
+  ]
+}

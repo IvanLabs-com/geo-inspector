@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in GEO Inspector doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Security issue?** Don't file it here. Use [Report a vulnerability](https://github.com/IvanLabs-com/geo-inspector/security/advisories/new) instead.
+        Never paste API keys, passwords or private article content into an issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a post in the block editor
+        2. Click "Run structural checks"
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: GEO Inspector 0.1.0, WordPress 7.2, PHP 8.4
+    validations:
+      required: true
+  - type: dropdown
+    id: editor
+    attributes:
+      label: Editor
+      options: ["Block editor", "Classic editor", "Both", "Not editor related"]
+  - type: input
+    id: provider
+    attributes:
+      label: AI provider and model (if relevant)
+      placeholder: OpenRouter, anthropic/claude-haiku-5.5
+  - type: textarea
+    id: logs
+    attributes:
+      label: Errors or logs
+      description: From the browser console or wp-content/debug.log. Remove any keys or personal data.
+      render: text

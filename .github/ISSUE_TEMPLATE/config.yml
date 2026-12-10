@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/IvanLabs-com/geo-inspector/security/advisories/new
+    about: Please report security issues privately, not as a public issue.
+  - name: Guide and documentation
+    url: https://ivanlabs.com/wordpress/geo-inspector/
+    about: How to set up and use GEO Inspector, step by step.

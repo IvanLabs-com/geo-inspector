@@ -1,0 +1,48 @@
+#!/bin/sh
+# Build the release zip from the working tree, excluding everything in .distignore:
+#
+#   .dev/build  -> dist/geo-inspector-<version>.zip
+#
+# The build fails if anything that looks like a referral or tracking link ends
+# up in the zip. The WordPress.org review team (2026-12, Guidelines 11 and 12)
+# does not allow referral-tracking links in wp-admin or the readme.
+set -eu
+
+root=$(cd "$(dirname "$0")/.." && pwd)
+cd "$root"
+
+version=$(sed -n 's/^ \* Version: *//p' geo-inspector.php | tr -d '[:space:]')
+stable=$(sed -n 's/^Stable tag: *//p' readme.txt | tr -d '[:space:]')
+if [ "$version" != "$stable" ]; then
+	echo "Version mismatch: geo-inspector.php says $version, readme.txt Stable tag says $stable" >&2
+	exit 1
+fi
+
+out="$root/dist"
+stage="$out/geo-inspector"
+rm -rf "$stage"
+mkdir -p "$stage"
+
+# .distignore lines are rsync-style anchored patterns; drop comments and blanks.
+excludes=$(mktemp)
+trap 'rm -f "$excludes"' EXIT
+grep -v '^[[:space:]]*#' .distignore | sed '/^[[:space:]]*$/d' > "$excludes"
+
+rsync -a --exclude-from="$excludes" ./ "$stage/"
+
+# Referral query parameters used by common affiliate platforms, sponsored rels,
+# and redirect/short-link domains. Any hit stops the build.
+pattern='[?&](fpr|via|ref|aff|affiliate|fp_ref|irclickid|utm_[a-z]+)=|rel="sponsored|(sjv\.io|pxf\.io|grsm\.io|partnerlinks\.io|dub\.sh|bit\.ly)/'
+if grep -rEn --exclude='*.png' --exclude='*.pot' "$pattern" "$stage"; then
+	echo "Build stopped: the lines above look like referral or tracking links." >&2
+	rm -rf "$stage"
+	exit 1
+fi
+
+zip_path="$out/geo-inspector-$version.zip"
+rm -f "$zip_path"
+(cd "$out" && zip -qr "$zip_path" geo-inspector)
+
+echo "Built $zip_path"
+echo "Files: $(find "$stage" -type f | wc -l)  Size: $(du -h "$zip_path" | cut -f1)"
+echo "No referral or tracking links found."
