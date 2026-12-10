@@ -86,9 +86,17 @@ Works in both the block editor (sidebar) and the classic editor (meta box).
 
 Download the latest release zip from [Releases](https://github.com/IvanLabs-com/geo-inspector/releases) (or build one with `.dev/build`), upload it under **Plugins → Add New → Upload Plugin**, and activate it. WordPress.org listing: pending review. Nothing changes on your public site, and nothing is sent anywhere until you ask for an AI audit.
 
-### Step 2: Run the free structural checks
+### Step 2: Open GEO Inspector and run the free structural checks
 
-Open any post. In the block editor, click the **GEO Inspector** icon (magnifying glass) in the top toolbar; in the classic editor, scroll to the **GEO Inspector** box. Click **Run structural checks**.
+Open any post or page in the editor, then open the GEO Inspector panel:
+
+- **Block editor:** click the **GEO Inspector** icon (a magnifier with a quotation mark) in the top toolbar, next to **Save**.
+- **Don't see the icon?** Open the **Options** menu (**⋮**, top right) → **Panels** → **GEO Inspector**. To keep the icon in the toolbar, click the **star** at the top of the GEO Inspector panel.
+- **Classic editor:** find the **GEO Inspector** box in the right-hand column, below **Publish**. If it's missing, open **Screen Options** at the top of the page and tick **GEO Inspector**.
+
+![The block editor's Options menu (three dots) open at Panels, showing the GEO Inspector entry; the GEO Inspector icon is also visible in the top toolbar](docs/images/01a-open-panel.png)
+
+In the panel, click **Run structural checks**.
 
 You get word and heading counts plus a list of notices. Click **Show bXXXX** next to a notice to jump to the block it refers to.
 
