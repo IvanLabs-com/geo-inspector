@@ -41,7 +41,7 @@ The plugin is free with no paid tier. It shows no ads or dashboard notices and c
 == Installation ==
 
 1. Install and activate.
-2. Open any post: the GEO Inspector sidebar (block editor) or meta box (classic editor) runs structural checks without a key.
+2. Open any post. In the block editor, click the GEO Inspector icon in the top toolbar, or open Options (⋮) → Panels → GEO Inspector. In the classic editor, use the GEO Inspector box in the right-hand column (enable it in Screen Options if it's hidden). Structural checks run without a key.
 3. For semantic audits, go to Settings → GEO Inspector, choose a provider, add your API key (preferably as a constant in wp-config.php, e.g. `define( 'GEO_INSPECTOR_OPENROUTER_KEY', '…' );`) and pick a model that supports JSON-schema output.
 
 On low-traffic sites WP-Cron can be delayed; run `wp geo-inspector run-queue` from a system cron for reliable processing.
