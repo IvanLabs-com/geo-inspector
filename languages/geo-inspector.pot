@@ -1,4 +1,4 @@
-# Copyright (C) 2026 IvanLabs
+# Copyright (C) 2026 Ivan Popov
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-10T22:24:37+00:00\n"
+"POT-Creation-Date: 2026-12-13T02:02:28+00:00\n"
 "Project-Id-Version: GEO Inspector 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/geo-inspector\n"
 "X-Domain: geo-inspector\n"
@@ -17,10 +17,10 @@ msgstr ""
 #. Plugin Name of the plugin
 #: geo-inspector.php:3
 #: src/Admin/ClassicMetaBox.php:31
-#: src/Admin/SettingsPage.php:34
-#: src/Admin/SettingsPage.php:138
-#: assets/js/editor.js:95
-#: assets/js/editor.js:98
+#: src/Admin/SettingsPage.php:50
+#: src/Admin/SettingsPage.php:154
+#: assets/js/editor.js:106
+#: assets/js/editor.js:109
 msgid "GEO Inspector"
 msgstr ""
 
@@ -36,7 +36,7 @@ msgstr ""
 
 #. Author of the plugin
 #: geo-inspector.php:9
-msgid "IvanLabs"
+msgid "Ivan Popov"
 msgstr ""
 
 #. Author URI of the plugin
@@ -49,375 +49,379 @@ msgstr ""
 msgid "Save the post once to enable analysis."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:29
+#: src/Admin/SettingsPage.php:30
 msgid "Settings"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:48
+#: src/Admin/SettingsPage.php:44
+msgid "More from IvanLabs"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:64
 msgid "You do not have permission to do this."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:113
+#: src/Admin/SettingsPage.php:129
 msgid "Key in wp-config.php"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:114
+#: src/Admin/SettingsPage.php:130
 msgid "Key in environment"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:115
+#: src/Admin/SettingsPage.php:131
 msgid "Key saved (encrypted)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:116
+#: src/Admin/SettingsPage.php:132
 msgid "No key yet"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:119
+#: src/Admin/SettingsPage.php:135
 msgid "Lite"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:120
+#: src/Admin/SettingsPage.php:136
 msgid "Balanced"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:121
+#: src/Admin/SettingsPage.php:137
 msgid "Pro"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:125
-#: src/Admin/SettingsPage.php:145
+#: src/Admin/SettingsPage.php:141
+#: src/Admin/SettingsPage.php:161
 msgid "Provider"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:126
-#: src/Admin/SettingsPage.php:149
-#: src/Admin/SettingsPage.php:270
-#: src/Admin/SettingsPage.php:295
+#: src/Admin/SettingsPage.php:142
+#: src/Admin/SettingsPage.php:165
+#: src/Admin/SettingsPage.php:286
+#: src/Admin/SettingsPage.php:311
 msgid "Model"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:127
-#: src/Admin/SettingsPage.php:312
+#: src/Admin/SettingsPage.php:143
+#: src/Admin/SettingsPage.php:328
 msgid "Cost controls"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:128
+#: src/Admin/SettingsPage.php:144
 msgid "Privacy"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:129
+#: src/Admin/SettingsPage.php:145
 msgid "Advanced"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:130
-#: src/Admin/SettingsPage.php:423
+#: src/Admin/SettingsPage.php:146
+#: src/Admin/SettingsPage.php:439
 msgid "Methodology"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:139
+#: src/Admin/SettingsPage.php:155
 msgid "Audits how easy an article is to extract, attribute and cite for AI answer engines. It does not predict real citations or guarantee visibility, and it never changes your content."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:140
+#: src/Admin/SettingsPage.php:156
 msgid "How to use GEO Inspector"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:140
-#: src/Admin/SettingsPage.php:449
+#: src/Admin/SettingsPage.php:156
+#: src/Admin/SettingsPage.php:465
 msgid "(opens in a new tab)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:157
+#: src/Admin/SettingsPage.php:173
 msgid "Not selected"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:162
-#: src/Admin/SettingsPage.php:227
+#: src/Admin/SettingsPage.php:178
+#: src/Admin/SettingsPage.php:243
 msgid "API key"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:170
+#: src/Admin/SettingsPage.php:186
 msgid "Settings saved."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:176
+#: src/Admin/SettingsPage.php:192
 msgid "Settings sections"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:190
+#: src/Admin/SettingsPage.php:206
 msgid "AI provider"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:191
+#: src/Admin/SettingsPage.php:207
 msgid "Bring your own key. AI audits are optional and billed by the provider directly to your account; the free structural checks work without any key."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:207
+#: src/Admin/SettingsPage.php:223
 msgid "Create an account"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:208
+#: src/Admin/SettingsPage.php:224
 msgid "Get an API key"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:209
+#: src/Admin/SettingsPage.php:225
 msgid "Provider privacy policy"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:216
+#: src/Admin/SettingsPage.php:232
 msgid "Base URL (…/v1)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:220
+#: src/Admin/SettingsPage.php:236
 msgid "Display name"
 msgstr ""
 
 #. translators: 1: masked key, 2: constant name
-#: src/Admin/SettingsPage.php:232
+#: src/Admin/SettingsPage.php:248
 #, php-format
 msgid "Set in wp-config.php / environment (%1$s) as %2$s. Not editable here."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:238
+#: src/Admin/SettingsPage.php:254
 msgid "Paste a key"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:242
+#: src/Admin/SettingsPage.php:258
 msgid "The stored key can no longer be decrypted (wp-config secrets changed). Paste it again."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:244
+#: src/Admin/SettingsPage.php:260
 msgid "Stored encrypted. Leave empty to keep it."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:245
+#: src/Admin/SettingsPage.php:261
 msgid "Remove stored key"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:252
+#: src/Admin/SettingsPage.php:268
 msgid "Test connection"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:261
+#: src/Admin/SettingsPage.php:277
 msgid "Keys cannot be stored in the database securely on this site (no unique wp-config secrets). Define GEO_INSPECTOR_<PROVIDER>_KEY in wp-config.php instead."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:263
+#: src/Admin/SettingsPage.php:279
 msgid "Tip: the safest option is a constant in wp-config.php, e.g. define( 'GEO_INSPECTOR_OPENROUTER_KEY', '…' ); Keys are never sent to the browser."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:271
+#: src/Admin/SettingsPage.php:287
 msgid "Pick a quality level, or any model from the list. Presets are resolved from the provider's current catalogue when you click them and saved as a fixed model ID: the plugin never switches model on its own."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:275
+#: src/Admin/SettingsPage.php:291
 msgid "Loading models and prices…"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:279
+#: src/Admin/SettingsPage.php:295
 msgid "Selected model ID"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:286
+#: src/Admin/SettingsPage.php:302
 msgid "All models, cheapest first"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:288
+#: src/Admin/SettingsPage.php:304
 msgid "Filter models"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:289
+#: src/Admin/SettingsPage.php:305
 msgid "Filter: claude, llama, mistral…"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:290
+#: src/Admin/SettingsPage.php:306
 msgid "Only suitable models (JSON-schema output, 32k+ context, text)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:291
+#: src/Admin/SettingsPage.php:307
 msgid "Refresh list"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:296
+#: src/Admin/SettingsPage.php:312
 msgid "Input $/1M"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:297
+#: src/Admin/SettingsPage.php:313
 msgid "Output $/1M"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:298
+#: src/Admin/SettingsPage.php:314
 msgid "≈ per audit"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:299
+#: src/Admin/SettingsPage.php:315
 msgid "Context"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:300
+#: src/Admin/SettingsPage.php:316
 msgid "Action"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:313
+#: src/Admin/SettingsPage.php:329
 msgid "Every AI audit spends money on your API account. These limits keep that predictable."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:318
+#: src/Admin/SettingsPage.php:334
 msgid "Who can run AI audits"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:323
+#: src/Admin/SettingsPage.php:339
 msgid "Administrators only"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:324
+#: src/Admin/SettingsPage.php:340
 msgid "Editors and administrators"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:325
+#: src/Admin/SettingsPage.php:341
 msgid "Authors and above"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:326
+#: src/Admin/SettingsPage.php:342
 msgid "Contributors and above"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:333
+#: src/Admin/SettingsPage.php:349
 msgid "Anyone who can edit a post can still run the free local checks."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:337
+#: src/Admin/SettingsPage.php:353
 msgid "AI audits per user per 24h"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:338
+#: src/Admin/SettingsPage.php:354
 msgid "0 = unlimited"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:341
+#: src/Admin/SettingsPage.php:357
 msgid "Max output tokens"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:345
+#: src/Admin/SettingsPage.php:361
 msgid "Max article characters"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:347
+#: src/Admin/SettingsPage.php:363
 msgid "Longer articles are refused with a clear message, never silently truncated."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:350
+#: src/Admin/SettingsPage.php:366
 msgid "Request timeout (seconds)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:354
+#: src/Admin/SettingsPage.php:370
 msgid "Price for estimates (USD per 1M tokens)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:357
+#: src/Admin/SettingsPage.php:373
 msgid "Input"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:358
+#: src/Admin/SettingsPage.php:374
 msgid "Output"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:360
+#: src/Admin/SettingsPage.php:376
 msgid "Optional. Used only for the pre-run estimate. If empty, OpenRouter's public list price is used when available; otherwise the estimate is shown as unknown (never as free). Actual cost is shown only when the provider reports it."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:364
+#: src/Admin/SettingsPage.php:380
 msgid "Repair attempt"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:365
+#: src/Admin/SettingsPage.php:381
 msgid "If the model returns malformed output, ask it once to correct it."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:366
+#: src/Admin/SettingsPage.php:382
 msgid "This makes one extra, billed request in that case. Off by default."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:375
+#: src/Admin/SettingsPage.php:391
 msgid "Data and privacy"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:376
+#: src/Admin/SettingsPage.php:392
 msgid "What leaves your site, and how long results are kept."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:379
+#: src/Admin/SettingsPage.php:395
 msgid "Nothing is sent anywhere until an editor clicks “Analyze” and confirms. Then the saved article (title, excerpt, block text, headings, link URLs, post type, language, dates) and the local check results are sent to the selected provider only. No telemetry is sent to IvanLabs. Prompts, article text and keys are never written to logs."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:382
+#: src/Admin/SettingsPage.php:398
 msgid "Keep audit results for (days)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:386
+#: src/Admin/SettingsPage.php:402
 msgid "On uninstall"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:387
+#: src/Admin/SettingsPage.php:403
 msgid "Delete all audits, settings and stored keys when the plugin is deleted."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:396
+#: src/Admin/SettingsPage.php:412
 msgid "Advanced: local endpoints"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:397
+#: src/Admin/SettingsPage.php:413
 msgid "Only needed for a model server on your own network, such as a local LLM."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:400
+#: src/Admin/SettingsPage.php:416
 msgid "Risk: allowing private or loopback addresses lets this site send requests inside your network. Only allowlist hosts you run yourself (e.g. a local LLM server)."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:403
+#: src/Admin/SettingsPage.php:419
 msgid "Allow local endpoints"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:404
+#: src/Admin/SettingsPage.php:420
 msgid "Enable the allowlist below"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:407
+#: src/Admin/SettingsPage.php:423
 msgid "Allowlist (host:port per line)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:414
+#: src/Admin/SettingsPage.php:430
 msgid "Save Changes"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:415
+#: src/Admin/SettingsPage.php:431
 msgid "Changes apply to new audits. Existing results are kept."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:424
+#: src/Admin/SettingsPage.php:440
 msgid "The AI model scores each category 0–100 (or “not assessable”) and must cite block IDs and exact excerpts; the plugin checks every excerpt against your text. The overall score is computed by the plugin, not the model, and is hidden when less than the threshold of weighted categories could be assessed."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:428
+#: src/Admin/SettingsPage.php:444
 msgid "Category"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:428
+#: src/Admin/SettingsPage.php:444
 msgid "Weight"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:428
+#: src/Admin/SettingsPage.php:444
 msgid "What is evaluated"
 msgstr ""
 
 #. translators: 1: rubric version, 2: coverage threshold
-#: src/Admin/SettingsPage.php:442
+#: src/Admin/SettingsPage.php:458
 #, php-format
 msgid "Rubric v%1$s. Coverage threshold: %2$d%%. Weights and threshold are initial hypotheses, not validated ranking factors of any search or answer engine."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:449
+#: src/Admin/SettingsPage.php:465
 msgid "Read the full documentation"
 msgstr ""
 

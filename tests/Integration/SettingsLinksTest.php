@@ -54,6 +54,23 @@ final class SettingsLinksTest extends TestCase {
 		$this->assertStringContainsString( 'href="https://ivanlabs.com/wordpress/geo-inspector/"', $html );
 	}
 
+	public function test_plugins_screen_row_links_to_ivanlabs_without_tracking(): void {
+		$page = new SettingsPage( Plugin::instance() );
+		$own  = $page->row_meta( array(), plugin_basename( GEO_INSPECTOR_FILE ) );
+		$this->assertCount( 1, $own );
+		$this->assertStringContainsString( 'href="https://ivanlabs.com/wordpress/"', $own[0] );
+		$this->assertStringContainsString( 'More from IvanLabs', $own[0] );
+		$this->assertStringNotContainsString( '?', $own[0], 'Row link must carry no query string (utm_*, referral codes).' );
+		$this->assertSame( array( 'x' ), $page->row_meta( array( 'x' ), 'other-plugin/other-plugin.php' ), 'Other plugins\' rows are untouched.' );
+	}
+
+	public function test_plugin_header_matches_role_coster(): void {
+		$data = get_file_data( GEO_INSPECTOR_FILE, array( 'author' => 'Author', 'author_uri' => 'Author URI', 'plugin_uri' => 'Plugin URI' ) );
+		$this->assertSame( 'Ivan Popov', $data['author'] );
+		$this->assertSame( 'https://ivanlabs.com/', $data['author_uri'] );
+		$this->assertSame( 'https://ivanlabs.com/wordpress/geo-inspector/', $data['plugin_uri'] );
+	}
+
 	public function test_no_referral_machinery_remains(): void {
 		$this->assertFalse( has_filter( 'geo_inspector_related_tool_links' ) );
 		$this->assertArrayNotHasKey( 'show_referral_links', Settings::defaults() );
