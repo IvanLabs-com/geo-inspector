@@ -23,10 +23,26 @@ final class SettingsPage {
 		add_action( 'admin_post_geo_inspector_save', array( $this, 'save' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'assets' ) );
 		add_filter( 'plugin_action_links_' . plugin_basename( GEO_INSPECTOR_FILE ), array( $this, 'action_links' ) );
+		add_filter( 'plugin_row_meta', array( $this, 'row_meta' ), 10, 2 );
 	}
 
 	public function action_links( array $links ): array {
 		array_unshift( $links, '<a href="' . esc_url( admin_url( 'options-general.php?page=' . self::SLUG ) ) . '">' . esc_html__( 'Settings', 'geo-inspector' ) . '</a>' );
+		return $links;
+	}
+
+	/**
+	 * "More from IvanLabs" under the plugin on the Plugins screen, as Role-Coster has.
+	 * A plain link with no tracking parameters (.dev/build rejects utm_* and referral codes).
+	 *
+	 * @param string[] $links Existing row links.
+	 * @param string   $file  Plugin basename of the row being rendered.
+	 * @return string[]
+	 */
+	public function row_meta( array $links, string $file ): array {
+		if ( plugin_basename( GEO_INSPECTOR_FILE ) === $file ) {
+			$links[] = '<a href="' . esc_url( 'https://ivanlabs.com/wordpress/' ) . '" target="_blank" rel="noopener">' . esc_html__( 'More from IvanLabs', 'geo-inspector' ) . '</a>';
+		}
 		return $links;
 	}
 
