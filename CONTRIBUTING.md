@@ -37,7 +37,7 @@ There is no JS build step. Use the WordPress script globals already used in `ass
 - [ ] `.dev/test` passes, and new behaviour has tests.
 - [ ] PHP follows the WordPress coding standards already used in `src/` (escaping on output, sanitising on input, capability checks and nonces on every write).
 - [ ] New user-facing strings use the `geo-inspector` text domain, with translator comments for placeholders.
-- [ ] No new outbound requests, tracking, ads, or referral/affiliate links. `.dev/build` refuses to build if it finds any, and the WordPress.org guidelines forbid them.
+- [ ] No new outbound requests, tracking, ads, or referral/affiliate links. `.dev/build` refuses to build if it finds any, and the WordPress.org guidelines forbid them. The one exception: links to ivanlabs.com may carry `utm_*` campaign tags (built with `SettingsPage::ivanlabs_url()`), the same as Role-Coster's.
 - [ ] `readme.txt` changelog updated if users will notice the change.
 
 ## Commit messages

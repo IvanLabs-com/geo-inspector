@@ -283,7 +283,7 @@ echo '10.10.10.236 geoinspector.test' | sudo tee -a /etc/hosts
 .dev/seed.sh                    # fixture posts (Gutenberg and classic)
 .dev/test                       # PHPUnit inside the container (unit + integration)
 .dev/wp geo-inspector local 4   # WP-CLI passthrough
-.dev/build                      # release zip in dist/, fails on any referral or tracking link
+.dev/build                      # release zip in dist/, fails on referral links and on utm_* tags outside ivanlabs.com
 ```
 
 The repo is bind-mounted as `wp-content/plugins/geo-inspector`. `.dev/mu-plugins/geo-inspector-dev.php` (copied into the container only) fakes provider responses for model `dev/fake`, so tests and demos cost nothing. The local admin login set by `provision.sh` is for the `.test` site only.

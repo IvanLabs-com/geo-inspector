@@ -32,9 +32,19 @@ rsync -a --exclude-from="$excludes" ./ "$stage/"
 
 # Referral query parameters used by common affiliate platforms, sponsored rels,
 # and redirect/short-link domains. Any hit stops the build.
-pattern='[?&](fpr|via|ref|aff|affiliate|fp_ref|irclickid|utm_[a-z]+)=|rel="sponsored|(sjv\.io|pxf\.io|grsm\.io|partnerlinks\.io|dub\.sh|bit\.ly)/'
+pattern='[?&](fpr|via|ref|aff|affiliate|fp_ref|irclickid)=|rel="sponsored|(sjv\.io|pxf\.io|grsm\.io|partnerlinks\.io|dub\.sh|bit\.ly)/'
 if grep -rEn --exclude='*.png' --exclude='*.pot' "$pattern" "$stage"; then
 	echo "Build stopped: the lines above look like referral or tracking links." >&2
+	rm -rf "$stage"
+	exit 1
+fi
+
+# utm_* campaign tags are allowed only on links to IvanLabs' own site (the same
+# tags Role-Coster uses). On any other host they stop the build.
+utm_hits=$(grep -rEno --exclude='*.png' --exclude='*.pot' 'https?://[^"'"'"' <>)]+[?&]utm_[a-z]+=' "$stage" | grep -vE ':https://ivanlabs\.com/' || true)
+if [ -n "$utm_hits" ]; then
+	printf '%s\n' "$utm_hits"
+	echo "Build stopped: utm_* tags are allowed only on https://ivanlabs.com/ links." >&2
 	rm -rf "$stage"
 	exit 1
 fi
@@ -45,4 +55,4 @@ rm -f "$zip_path"
 
 echo "Built $zip_path"
 echo "Files: $(find "$stage" -type f | wc -l)  Size: $(du -h "$zip_path" | cut -f1)"
-echo "No referral or tracking links found."
+echo "No referral links; utm_* tags only on ivanlabs.com links."
