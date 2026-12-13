@@ -9,7 +9,8 @@ use PHPUnit\Framework\TestCase;
 /**
  * WordPress.org Guidelines 11 and 12: no referral or promotional links in wp-admin.
  * The settings page may link only to the AI providers (keys, privacy) and to the
- * plugin's own documentation. Tool recommendations live on ivanlabs.com.
+ * plugin's own documentation. IvanLabs links may carry Role-Coster-style utm_* tags;
+ * no other host may carry a query string.
  */
 final class SettingsLinksTest extends TestCase {
 
@@ -47,20 +48,40 @@ final class SettingsLinksTest extends TestCase {
 				continue; // Anchors and this site's own admin URLs.
 			}
 			$this->assertContains( $host, self::ALLOWED_HOSTS, "Unexpected external link: $href" );
-			$this->assertArrayNotHasKey( 'query', (array) wp_parse_url( $href ), "Link carries a query string: $href" );
+			$this->assertOnlyIvanLabsCampaignTags( $href );
 		}
 		$this->assertStringNotContainsString( 'sponsored', $html );
 		$this->assertStringNotContainsString( 'geo-sec-tools', $html );
-		$this->assertStringContainsString( 'href="https://ivanlabs.com/wordpress/geo-inspector/"', $html );
+		$this->assertStringContainsString( 'href="https://ivanlabs.com/wordpress/geo-inspector/?utm_source=geo-inspector&#038;utm_medium=plugin&#038;utm_campaign=settings-header"', $html );
+		$this->assertStringContainsString( 'utm_campaign=settings-footer', $html );
 	}
 
-	public function test_plugins_screen_row_links_to_ivanlabs_without_tracking(): void {
+	/**
+	 * Query strings are allowed only on ivanlabs.com and only as Role-Coster-style
+	 * campaign tags: no referral codes, and no tags on any other host.
+	 */
+	private function assertOnlyIvanLabsCampaignTags( string $href ): void {
+		$query = (string) wp_parse_url( $href, PHP_URL_QUERY );
+		if ( '' === $query ) {
+			return;
+		}
+		$this->assertSame( 'ivanlabs.com', wp_parse_url( $href, PHP_URL_HOST ), "Query string on a non-IvanLabs link: $href" );
+		parse_str( $query, $args );
+		$keys = array_keys( $args );
+		sort( $keys );
+		$this->assertSame( array( 'utm_campaign', 'utm_medium', 'utm_source' ), $keys, "Unexpected parameters: $href" );
+		$this->assertSame( 'geo-inspector', $args['utm_source'] );
+		$this->assertSame( 'plugin', $args['utm_medium'] );
+	}
+
+	public function test_plugins_screen_row_links_to_ivanlabs_like_role_coster(): void {
 		$page = new SettingsPage( Plugin::instance() );
 		$own  = $page->row_meta( array(), plugin_basename( GEO_INSPECTOR_FILE ) );
 		$this->assertCount( 1, $own );
-		$this->assertStringContainsString( 'href="https://ivanlabs.com/wordpress/"', $own[0] );
+		$this->assertStringContainsString( 'href="https://ivanlabs.com/wordpress/?utm_source=geo-inspector&#038;utm_medium=plugin&#038;utm_campaign=plugins-screen"', $own[0] );
 		$this->assertStringContainsString( 'More from IvanLabs', $own[0] );
-		$this->assertStringNotContainsString( '?', $own[0], 'Row link must carry no query string (utm_*, referral codes).' );
+		preg_match( '/href="([^"]+)"/', $own[0], $m );
+		$this->assertOnlyIvanLabsCampaignTags( html_entity_decode( $m[1] ) );
 		$this->assertSame( array( 'x' ), $page->row_meta( array( 'x' ), 'other-plugin/other-plugin.php' ), 'Other plugins\' rows are untouched.' );
 	}
 

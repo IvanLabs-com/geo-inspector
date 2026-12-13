@@ -32,8 +32,27 @@ final class SettingsPage {
 	}
 
 	/**
+	 * Link to ivanlabs.com tagged the same way as Role-Coster's links
+	 * (utm_source / utm_medium / utm_campaign). The tags only label the visit for
+	 * the site's own analytics; nothing is sent from this site and no referral code
+	 * is involved. .dev/build allows utm_* on ivanlabs.com links and nowhere else.
+	 *
+	 * @param string $path      Path on ivanlabs.com, e.g. 'wordpress/geo-inspector/'.
+	 * @param string $placement Where the link sits, used as utm_campaign.
+	 */
+	private function ivanlabs_url( string $path, string $placement ): string {
+		return add_query_arg(
+			array(
+				'utm_source'   => 'geo-inspector',
+				'utm_medium'   => 'plugin',
+				'utm_campaign' => $placement,
+			),
+			'https://ivanlabs.com/' . ltrim( $path, '/' )
+		);
+	}
+
+	/**
 	 * "More from IvanLabs" under the plugin on the Plugins screen, as Role-Coster has.
-	 * A plain link with no tracking parameters (.dev/build rejects utm_* and referral codes).
 	 *
 	 * @param string[] $links Existing row links.
 	 * @param string   $file  Plugin basename of the row being rendered.
@@ -41,7 +60,7 @@ final class SettingsPage {
 	 */
 	public function row_meta( array $links, string $file ): array {
 		if ( plugin_basename( GEO_INSPECTOR_FILE ) === $file ) {
-			$links[] = '<a href="' . esc_url( 'https://ivanlabs.com/wordpress/' ) . '" target="_blank" rel="noopener">' . esc_html__( 'More from IvanLabs', 'geo-inspector' ) . '</a>';
+			$links[] = '<a href="' . esc_url( $this->ivanlabs_url( 'wordpress/', 'plugins-screen' ) ) . '" target="_blank" rel="noopener">' . esc_html__( 'More from IvanLabs', 'geo-inspector' ) . '</a>';
 		}
 		return $links;
 	}
@@ -153,7 +172,7 @@ final class SettingsPage {
 					<div>
 						<h1 class="geo-hero-title"><?php esc_html_e( 'GEO Inspector', 'geo-inspector' ); ?></h1>
 						<p class="geo-hero-lead"><?php esc_html_e( 'Audits how easy an article is to extract, attribute and cite for AI answer engines. It does not predict real citations or guarantee visibility, and it never changes your content.', 'geo-inspector' ); ?></p>
-						<p class="geo-hero-links"><a href="https://ivanlabs.com/wordpress/geo-inspector/" target="_blank" rel="noopener"><?php esc_html_e( 'How to use GEO Inspector', 'geo-inspector' ); ?><span class="screen-reader-text"> <?php esc_html_e( '(opens in a new tab)', 'geo-inspector' ); ?></span></a></p>
+						<p class="geo-hero-links"><a href="<?php echo esc_url( $this->ivanlabs_url( 'wordpress/geo-inspector/', 'settings-header' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'How to use GEO Inspector', 'geo-inspector' ); ?><span class="screen-reader-text"> <?php esc_html_e( '(opens in a new tab)', 'geo-inspector' ); ?></span></a></p>
 					</div>
 				</div>
 				<dl class="geo-status">
@@ -462,7 +481,7 @@ final class SettingsPage {
 
 			<p class="geo-docs-footer">
 				<span class="dashicons dashicons-book-alt" aria-hidden="true"></span>
-				<a href="https://ivanlabs.com/wordpress/geo-inspector/" target="_blank" rel="noopener"><?php esc_html_e( 'Read the full documentation', 'geo-inspector' ); ?><span class="screen-reader-text"> <?php esc_html_e( '(opens in a new tab)', 'geo-inspector' ); ?></span></a>
+				<a href="<?php echo esc_url( $this->ivanlabs_url( 'wordpress/geo-inspector/', 'settings-footer' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Read the full documentation', 'geo-inspector' ); ?><span class="screen-reader-text"> <?php esc_html_e( '(opens in a new tab)', 'geo-inspector' ); ?></span></a>
 			</p>
 		</div>
 		<?php
