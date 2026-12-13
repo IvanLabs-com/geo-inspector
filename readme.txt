@@ -1,5 +1,5 @@
 === GEO Inspector ===
-Contributors: ivanlabs
+Contributors: aimagician
 Tags: ai, seo, content audit, generative engine optimization, citations
 Requires at least: 6.6
 Tested up to: 7.2
